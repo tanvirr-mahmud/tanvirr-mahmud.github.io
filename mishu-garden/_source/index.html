@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Where Flowers Dream · For Mishu</title>
+    <meta name="description" content="Wander through a sunlit flower garden, fly above the path, and find a surprise at sunset." />
+    <meta name="theme-color" content="#483a4c" />
+    <link rel="preload" as="image" href="./garden/atlas.webp" />
+    <style>
+      #welcome { position: fixed; inset: 0; display: grid; place-content: center; background: linear-gradient(#99899a,#ffe3b1 61%,#857c62); color:white; pointer-events:none; z-index:3; text-align:center; font: italic 26px Georgia,serif; transition:opacity .5s }
+    </style>
+  </head>
+  <body>
+    <div id="welcome" role="status">Growing your garden…</div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
